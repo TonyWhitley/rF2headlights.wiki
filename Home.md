@@ -12,17 +12,20 @@ Go to [the release page](https://github.com/TonyWhitley/rF2headlights/releases) 
 
 Run rF2headlights.exe and set it up the way you want.
 
-# Shared Memory
-rF2headlights depends on [rF2 Shared Memory Tools](https://forum.studio-397.com/index.php?threads/rf2-shared-memory-tools-for-developers.54282/) by [The Iron Wolf](https://forum.studio-397.com/index.php?members/44836/) which must be installed in rFactor. If you have already installed 
+## Shared Memory
+To control the headlights rF2headlights depends on [rF2 Shared Memory Tools](https://forum.studio-397.com/index.php?threads/rf2-shared-memory-tools-for-developers.54282/) by [The Iron Wolf](https://forum.studio-397.com/index.php?members/44836/) which must be installed in rFactor. If you have already installed [Crew Chief](http://thecrewchief.org/forum.php) (and if you haven't, you're missing out!) that will have installed the Shared Memory already.  If not, follow the instructions in [rF2 Shared Memory Tools](https://forum.studio-397.com/index.php?threads/rf2-shared-memory-tools-for-developers.54282/)
 
-***
+## Setting up rF2headlights
 
 On the left are the buttons or keys that you use
 
-*     You don't have to use all of the controls
-*     Toggle headlights is the same as the present control
-*     Flash headlights will flash them 4 times
-*     Headlights on and off switch the headlights no matter whether they are on or off (like the switch in a real car)
+_You don't have to use all of the controls_
+
+**Toggle headlights** is the same as the present control
+
+**Flash headlights** will flash them 4 times
+
+**Headlights on** and **off** switch the headlights no matter whether they are on or off (like the switch in a real car)
 
 ***
 
@@ -33,22 +36,27 @@ rFactor must be set up to use that key to toggle the headlights.
 
 In the middle are the Headlight Options
 
-*     Flash when pit limiter on will flash them when the pit limiter is on (wherever you are)
-*     Flash when in pit lane will flash them automatically when you enter the pit lane and stop them when you leave
-*     Headlights on at start will turn the headlights on when you get in the car, you can turn them off if you want
-*     You can set the durations (in milliseconds) of the flashes
-*     Automatic headlights will turn the headlights on for you when other drivers do. The slider selects when they turn on:
-1.          Driver turns them on (i.e. not automatic)
-1.          At least one other driver has them on
-1.          More than one other driver has them on
-1.          At least half of the other drivers have them on
-1.          All the other drivers have them on
+**Flash when pit limiter on** will flash them when the pit limiter is on (wherever you are)
+
+**Flash when in pit lane** will flash them automatically when you enter the pit lane and stop them when you leave
+
+**Headlights on at start** will turn the headlights on when you get in the car, you can turn them off if you want
+
+You can set the durations (in milliseconds) of the flashes with the sliders.
+
+**Automatic headlights** will turn the headlights on for you when other drivers do. The slider selects when they turn on:
+   *       Driver turns them on (i.e. not automatic)
+   *       At least one other driver has them on
+   *       More than one other driver has them on
+   *       At least half of the other drivers have them on
+   *       All the other drivers have them on
 
 ***
 
 On the right is a Status window which shows what rFactor is up to.
 
 When you change something and press Save configuration you have to close the program down and restart it before the changes will take effect.
-# Using
+
+# Using rF2headlights once you've set it up
 Just run rF2headlights.exe  It will handle the buttons you press and control the headlights by sending the keypress (**H** is the default)
 
