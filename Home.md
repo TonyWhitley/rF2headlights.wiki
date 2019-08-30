@@ -2,9 +2,9 @@
 
 Prompted by [this thread](https://forum.studio-397.com/index.php?threads/flashing-lights.63774/) here is a program that adds various controls of the headlights in rFactor 2.
 
-*     Flashing to warn a slower car
-*     Flashing in the pits
-*     Turning on the headlights automatically
+* Flashing to warn a slower car
+* Flashing in the pits
+* Turning on the headlights automatically
 
 # Installation
 
@@ -45,18 +45,20 @@ In the middle are the Headlight Options
 You can set the durations (in milliseconds) of the flashes with the sliders.
 
 **Automatic headlights** will turn the headlights on for you when other drivers do. The slider selects when they turn on:
-   *       Driver turns them on (i.e. not automatic)
-   *       At least one other driver has them on
-   *       More than one other driver has them on
-   *       At least half of the other drivers have them on
-   *       All the other drivers have them on
+* Driver turns them on (i.e. not automatic)
+* At least one other driver has them on
+* More than one other driver has them on
+* At least half of the other drivers have them on
+* All the other drivers have them on
 
 ***
 
 On the right is a Status window which shows what rFactor is up to.
 
-When you change something and press Save configuration you have to close the program down and restart it before the changes will take effect.
+When you change something and press **Save configuration** you have to close the program down and restart it before the changes will take effect.
 
 # Using rF2headlights once you've set it up
-Just run rF2headlights.exe  It will handle the buttons you press and control the headlights by sending the keypress (**H** is the default)
+Just run rF2headlights.exe
+
+It will handle the buttons you press and control the headlights by sending the keypress (**H** is the default)
 
