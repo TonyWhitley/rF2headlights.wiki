@@ -29,7 +29,7 @@ _You don't have to use all of the controls_
 
 ***
 
-**Below that is the key that is sent to rFactor to control the headlights, the H key in this case.**
+**Below that is the key that is sent to rFactor to control the headlights, the Ctrl key in this case.**
 rFactor must be set up to use that key to toggle the headlights.
 
 ***
