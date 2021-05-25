@@ -17,13 +17,15 @@ To control the headlights rF2headlights depends on [rF2 Shared Memory Tools](htt
 
 ## Setting up rF2headlights
 
+**When you change one of these and press **Save configuration** you have to _close the program down_ and restart it before the changes will take effect.**
+
 On the left are the buttons or keys that you use
 
 _You don't have to use all of the controls_
 
 **Toggle headlights** is the same as the present control
 
-**Flash headlights** will flash them 4 times
+**Flash headlights** will flash them **Overtake flash count** times
 
 **Headlights on** and **off** switch the headlights no matter whether they are on or off (like the switch in a real car)
 
@@ -42,6 +44,8 @@ In the middle are the Headlight Options
 
 **Headlights on at start** will turn the headlights on when you get in the car, you can turn them off if you want
 
+**Overtake flash count** is the number of times the lights are flashed.
+
 You can set the durations (in milliseconds) of the flashes with the sliders.
 
 **Automatic headlights** will turn the headlights on for you when other drivers do. The slider selects when they turn on:
@@ -54,8 +58,6 @@ You can set the durations (in milliseconds) of the flashes with the sliders.
 ***
 
 On the right is a Status window which shows what rFactor is up to.
-
-When you change something and press **Save configuration** you have to close the program down and restart it before the changes will take effect.
 
 # Using rF2headlights once you've set it up
 Just run rF2headlights.exe
